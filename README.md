@@ -7,3 +7,19 @@ Creating a *fork* is producing a personal copy of someone else's project. Forks 
 After forking this repository, you can make some changes to the project, and submit [a Pull Request](https://github.com/octocat/Spoon-Knife/pulls) as practice.
 
 For some more information on how to fork a repository, [check out our guide, "Forking Projects""](http://guides.github.com/overviews/forking/). Thanks! :sparkling_heart:
+## GitHub Collaboration Lab
+
+This project demonstrates collaborative software development
+using Git and GitHub.
+
+### Features
+- Repository forking and cloning
+- Feature branch creation
+- Commit and push operations
+- Pull request workflow
+- Code review and collaboration
+### How to Run
+
+1. Clone the repository.
+2. Open the project folder.
+3. Open index.html in a web browser.
