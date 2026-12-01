@@ -18,3 +18,8 @@ using Git and GitHub.
 - Commit and push operations
 - Pull request workflow
 - Code review and collaboration
+### How to Run
+
+1. Clone the repository.
+2. Open the project folder.
+3. Open index.html in a web browser.
